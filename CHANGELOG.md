@@ -2,6 +2,47 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.0.43] - 2026-12-03
+
+### Changed
+- Matched the active editor tab background to the editor and slightly lightened its label.
+- Marked the active editor tab with a muted gold underline (`#806640`) and removed the divider beneath the rest of the tab strip.
+
+### Development
+- Added a WSL launch configuration that opens the sample files for theme previews.
+
+## [0.0.39] - 2026-12-03
+
+### Changed
+- Softened the shared workbench dividers and matched the active modern tab fill to the editor tab fill.
+
+## [0.0.38] - 2026-12-03
+
+### Changed
+- Slightly deepened the editor and workbench background and lifted foregrounds, syntax accents, and selection fills.
+
+## [0.0.37] - 2026-12-03
+
+### Changed
+- Matched warning decorations and icons to the existing ochre used in lists and the debug console.
+
+## [0.0.36] - 2026-12-03
+
+### Changed
+- Softened warning underlines and their markers in the minimap and overview ruler.
+
+## [0.0.35] - 2026-12-03
+
+### Changed
+- Slightly dimmed comments to a warm gray across syntax and semantic highlighting.
+
+## [0.0.34] - 2026-12-03
+
+### Changed
+- Aligned syntax colors across TextMate and semantic highlighting, and improved comment contrast.
+- Unified interface dividers and highlighted the active tab with a subtle background.
+- Distinguished Git additions, changes and deletions, and separated blue, cyan and magenta in the terminal.
+
 ## [0.0.33] - 2026-09-06
 
 ### Fixed
