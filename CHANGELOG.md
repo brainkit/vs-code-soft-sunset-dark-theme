@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.0.52] - 2026-12-04
+
+### Changed
+- Restored the warm workbench backgrounds and terminal palette from 0.0.33.
+- Darkened the code editor slightly and matched the minimap and active file tab to its background.
+- Matched file tabs to the Terminal panel tab and unified workbench dividers in muted gold.
+
 ## [0.0.43] - 2026-12-03
 
 ### Changed
