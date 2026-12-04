@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
-- Made coral keywords, gold types and numbers, sage strings, and teal functions more saturated and slightly lighter in both TextMate and semantic highlighting.
+- Brightened gold types and numbers, sage strings, and teal functions, with a gentler increase in saturation for coral keywords in both TextMate and semantic highlighting.
 
 ## [0.0.52] - 2026-12-04
 
